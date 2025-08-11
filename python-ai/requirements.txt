@@ -1,0 +1,4 @@
+# Python requirements for backend
+openai
+psutil
+gitpython
